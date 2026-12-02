@@ -444,9 +444,10 @@ ul, ol {
   transition: background-color var(--transition), color var(--transition);
 }
 
-.mobile-nav-link:hover {
+.mobile-nav-link:hover,
+.mobile-nav-link.is-active {
   background-color: var(--bg-card);
-  color: var(--text-primary);
+  color: var(--accent-text);
 }
 
 .mobile-theme-toggle {
@@ -1494,6 +1495,179 @@ ul, ol {
 }
 
 /* ==========================================================================
+   Terms & Conditions Page & Plan Link
+   ========================================================================== */
+
+.plan-actions-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.plan-terms-link {
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-block: 4px;
+  transition: color var(--transition);
+}
+
+.plan-terms-link:hover {
+  color: var(--accent-text);
+}
+
+.inline-terms-link {
+  color: var(--accent-text);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.terms-hero {
+  position: relative;
+  padding-block: 48px 52px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.terms-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.terms-title {
+  font-size: clamp(2rem, 4.8vw, 3.2rem);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.terms-subtitle {
+  color: var(--text-secondary);
+  font-size: clamp(0.98rem, 1.8vw, 1.1rem);
+  max-width: 62ch;
+  margin-inline: auto;
+  margin-bottom: 24px;
+}
+
+.terms-hero-actions,
+.terms-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.terms-summary-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.terms-highlight-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.terms-highlight-featured {
+  border-color: rgba(0, 200, 83, 0.55);
+  background: var(--featured-bg);
+  box-shadow: var(--card-shadow);
+}
+
+.terms-highlight-card h3 {
+  font-size: 1.15rem;
+}
+
+.terms-highlight-card p {
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+}
+
+.terms-highlight-card strong {
+  color: var(--text-primary);
+}
+
+.terms-content-container {
+  max-width: 900px;
+}
+
+.terms-clauses {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.terms-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.terms-card-warn {
+  border-color: rgba(245, 158, 11, 0.45);
+}
+
+.terms-card-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.terms-clause-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent-text);
+}
+
+.terms-card-warn .terms-clause-num {
+  color: #F59E0B;
+}
+
+.terms-card h3 {
+  font-size: 1.2rem;
+}
+
+.terms-card p {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.terms-card strong {
+  color: var(--text-primary);
+}
+
+.terms-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding-left: 18px;
+  list-style: disc;
+  color: var(--text-secondary);
+  font-size: 0.93rem;
+}
+
+.terms-list li::marker {
+  color: var(--accent-text);
+}
+
+/* ==========================================================================
    Responsive Breakpoints (Mobile-First)
    ========================================================================== */
 
@@ -1606,6 +1780,10 @@ ul, ol {
 
   .features-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .terms-summary-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

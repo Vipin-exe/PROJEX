@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050507" id="theme-color-meta" />
+    <title>Terms &amp; Conditions — ProjeX Capstone Rentals</title>
+    <meta name="description"
+        content="ProjeX rental terms and conditions: full component advance deposit, rental fee deduction on safe return, and broken/damaged component or circuit deduction policy." />
+
+    <!-- Apply saved theme before CSS paints to prevent flash -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('projex-theme');
+                var theme = saved === 'light' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', theme);
+                var meta = document.getElementById('theme-color-meta');
+                if (meta) meta.setAttribute('content', theme === 'light' ? '#F6F8FA' : '#050507');
+            } catch (e) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+
+    <!-- Google Fonts: Space Grotesk + Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html#top" class="brand" aria-label="ProjeX Home">
+                <img src="logo.png" alt="ProjeX Logo" class="brand-logo" width="852" height="328" fetchpriority="high"
+                    decoding="sync" />
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="index.html#projects" class="nav-link">Projects</a>
+                <a href="index.html#how-it-works" class="nav-link">How It Works</a>
+                <a href="index.html#rent-vs-buy" class="nav-link">Rent vs Buy</a>
+                <a href="index.html#faq" class="nav-link">FAQ</a>
+                <a href="terms.html" class="nav-link is-active" aria-current="page">Terms</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle js-theme-toggle" id="theme-toggle"
+                    aria-label="Switch to light mode" aria-pressed="false" title="Toggle light/dark theme">
+                    <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                        </path>
+                    </svg>
+                    <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <span class="theme-toggle-text">Light</span>
+                </button>
+
+                <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20would%20like%20to%20book%20a%20final-year%20project."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-book-btn js-wa-book"
+                    data-wa-project="General Project Booking" data-wa-plan="Book">
+                    Book a Project
+                </a>
+
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-menu" id="mobile-menu" hidden>
+            <div class="container mobile-menu-inner">
+                <a href="index.html#projects" class="mobile-nav-link">Projects</a>
+                <a href="index.html#how-it-works" class="mobile-nav-link">How It Works</a>
+                <a href="index.html#rent-vs-buy" class="mobile-nav-link">Rent vs Buy</a>
+                <a href="index.html#faq" class="mobile-nav-link">FAQ</a>
+                <a href="terms.html" class="mobile-nav-link is-active" aria-current="page">Terms &amp; Conditions</a>
+                <button type="button" class="mobile-theme-toggle js-theme-toggle" id="mobile-theme-toggle"
+                    aria-label="Switch to light mode" aria-pressed="false">
+                    <span class="mobile-theme-label">Appearance</span>
+                    <span class="mobile-theme-badge">
+                        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path
+                                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                            </path>
+                        </svg>
+                        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                        <span class="theme-toggle-text">Light</span>
+                    </span>
+                </button>
+                <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20would%20like%20to%20book%20a%20final-year%20project."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full js-wa-book"
+                    data-wa-project="General Project Booking" data-wa-plan="Book">
+                    Book a Project
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- Page Header -->
+        <section class="terms-hero">
+            <div class="hero-pcb-bg" aria-hidden="true">
+                <div class="hero-glow"></div>
+            </div>
+            <div class="container terms-hero-inner">
+                <div class="hero-badge">
+                    <span class="pulse-dot" aria-hidden="true"></span>
+                    <span>ProjeX Rental Agreement &amp; Deposit Policy</span>
+                </div>
+                <h1 class="terms-title">Rental Terms &amp; <span class="text-accent">Conditions</span></h1>
+                <p class="terms-subtitle">
+                    Clear, student-friendly rules for renting hardware kits and software builds. Know exactly how the
+                    full component advance, rental fee deduction, and damage deductions work before you book.
+                </p>
+                <div class="terms-hero-actions">
+                    <a href="index.html#projects" class="btn btn-outline btn-sm">
+                        &larr; Back to Projects
+                    </a>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20have%20a%20question%20about%20the%20rental%20terms%20and%20advance%20deposit."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm js-wa-book"
+                        data-wa-project="Rental Terms Inquiry" data-wa-plan="Inquiry">
+                        Ask on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Visual Summary: How the Advance & Deduction Works -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">At a Glance</span>
+                    <h2 class="section-title">How the Rental Advance &amp; Refund Works</h2>
+                    <p class="section-subtitle">
+                        No hidden fees—just a transparent 3-step settlement for every hardware rental.
+                    </p>
+                </div>
+
+                <div class="terms-summary-grid">
+                    <article class="terms-highlight-card">
+                        <span class="step-number">01</span>
+                        <h3>Pay Full Component Amount</h3>
+                        <p>
+                            Before kit handover or dispatch, students pay the <strong>full value of the components</strong> as a refundable advance security deposit.
+                        </p>
+                    </article>
+
+                    <article class="terms-highlight-card terms-highlight-featured">
+                        <span class="step-number">02</span>
+                        <h3>We Keep Only the Rental Cost</h3>
+                        <p>
+                            After your rental period ends and the kit returns safely, we deduct <strong>only the agreed renting cost</strong> and repay the remaining advance amount.
+                        </p>
+                    </article>
+
+                    <article class="terms-highlight-card">
+                        <span class="step-number">03</span>
+                        <h3>Damage / Breakage Deduction</h3>
+                        <p>
+                            If any components, sensors, or circuits are broken or damaged during your rental, the <strong>cost of the damaged parts is deducted</strong> from your advance.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Terms Clauses -->
+        <section class="section section-alt">
+            <div class="container terms-content-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Official Policy</span>
+                    <h2 class="section-title">Detailed Terms &amp; Conditions</h2>
+                    <p class="section-subtitle">
+                        By booking a ProjeX hardware kit or software demo under the Rent Plan, you agree to the following terms:
+                    </p>
+                </div>
+
+                <div class="terms-clauses">
+                    <article class="terms-card">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 1</span>
+                            <h3>Full Component Advance Deposit</h3>
+                        </div>
+                        <p>
+                            For all hardware project rentals (ECE, EEE, IoT, Embedded, and Robotics kits), students must pay the
+                            <strong>full cost of all hardware components</strong> (microcontrollers, sensors, batteries, motors, custom PCBs,
+                            displays, and enclosures) as an advance security amount prior to delivery or pickup.
+                        </p>
+                        <ul class="terms-list">
+                            <li>The exact advance amount and rental fee for your selected kit are confirmed on WhatsApp before booking.</li>
+                            <li>Your kit is reserved and dispatched only after the advance payment is received.</li>
+                        </ul>
+                    </article>
+
+                    <article class="terms-card">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 2</span>
+                            <h3>Rental Fee Deduction &amp; Advance Repayment</h3>
+                        </div>
+                        <p>
+                            Once your rental period is complete and you return the hardware kit in good, working condition, ProjeX
+                            charges <strong>only the agreed renting cost</strong> and repays the balance advance amount back to you.
+                        </p>
+                        <ul class="terms-list">
+                            <li><strong>Example:</strong> If a kit's full component advance is &#8377;3,500 and the rental cost is &#8377;700, on safe return we deduct &#8377;700 and refund <strong>&#8377;2,800</strong> back to you.</li>
+                            <li>Refunds are processed via UPI or bank transfer within <strong>24 hours</strong> after kit inspection at return.</li>
+                        </ul>
+                    </article>
+
+                    <article class="terms-card terms-card-warn">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 3</span>
+                            <h3>Broken, Burnt, or Damaged Components &amp; Circuits</h3>
+                        </div>
+                        <p>
+                            Students are responsible for handling the rented hardware carefully during practice, transport, and college viva.
+                            If any components, modules, or circuits are broken, burnt, shorted, water-damaged, altered without permission,
+                            or lost during the rental period:
+                        </p>
+                        <ul class="terms-list">
+                            <li><strong>Exact Part Deduction:</strong> The replacement or repair cost of the broken/damaged components or circuits will be deducted from your advance deposit in addition to the rental cost.</li>
+                            <li><strong>Total Kit Loss / Unusable Board:</strong> If the main circuit or majority of components are rendered unusable or not returned, the remaining advance covers the full component cost.</li>
+                            <li><strong>Normal Wear Covered:</strong> Minor wear on jumper wires, tape, or normal battery discharge is never charged.</li>
+                        </ul>
+                    </article>
+
+                    <article class="terms-card">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 4</span>
+                            <h3>Inspection at Delivery &amp; Return</h3>
+                        </div>
+                        <p>
+                            Every hardware kit is tested and demonstrated working before handover (via live check at pickup or test video
+                            before courier dispatch).
+                        </p>
+                        <ul class="terms-list">
+                            <li>Students should verify kit completeness and working status immediately upon receiving it and report any transit issue the same day.</li>
+                            <li>Upon return, our team tests power-on, sensor readings, motors, and circuit integrity before releasing the advance refund.</li>
+                        </ul>
+                    </article>
+
+                    <article class="terms-card">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 5</span>
+                            <h3>Rental Duration, Extensions &amp; Late Returns</h3>
+                        </div>
+                        <p>
+                            A standard rental covers <strong>5 to 7 days</strong> around your internal review or final viva date.
+                        </p>
+                        <ul class="terms-list">
+                            <li>If your college postpones your review, notify us on WhatsApp at least <strong>24 hours before</strong> your return date to extend at a minimal daily fee.</li>
+                            <li>Unapproved late returns beyond the agreed rental window may incur an additional daily rental deduction from the advance amount.</li>
+                        </ul>
+                    </article>
+
+                    <article class="terms-card">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 6</span>
+                            <h3>Upgrading from Rent to Buy</h3>
+                        </div>
+                        <p>
+                            Want to keep the hardware kit permanently for college submission or exhibitions? You can switch from the
+                            <strong>Rent Plan</strong> to the <strong>Buy Plan</strong> anytime before returning the kit.
+                        </p>
+                        <ul class="terms-list">
+                            <li>The advance and rental amount already paid are adjusted directly toward the final Buy price—you only pay any remaining balance (or receive any excess back if applicable).</li>
+                        </ul>
+                    </article>
+
+                    <article class="terms-card">
+                        <div class="terms-card-head">
+                            <span class="terms-clause-num">Section 7</span>
+                            <h3>Software Rentals &amp; Academic Usage</h3>
+                        </div>
+                        <p>
+                            For software-only rentals (CSE, IT, AI/ML, Full-Stack, Cybersecurity), demo access and walkthrough support are
+                            provided strictly for your scheduled review period.
+                        </p>
+                        <ul class="terms-list">
+                            <li>Full source code ownership, repository transfer, and permanent deployment rights are included under the <strong>Buy Plan</strong>.</li>
+                            <li>Unauthorized resale or commercial redistribution of rented software builds or documentation is not permitted.</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <!-- Bottom Callout -->
+                <div class="custom-banner">
+                    <div class="custom-banner-text">
+                        <h3>Ready to book your project under transparent terms?</h3>
+                        <p>Message us on WhatsApp to confirm component advance, rental pricing, and review dates for your kit.</p>
+                    </div>
+                    <div class="terms-banner-actions">
+                        <a href="index.html#projects" class="btn btn-outline">Browse Projects</a>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20have%20read%20the%20rental%20terms%20and%20would%20like%20to%20book%20a%20project."
+                            target="_blank" rel="noopener noreferrer" class="btn btn-primary js-wa-book"
+                            data-wa-project="Rental Booking (Terms Accepted)" data-wa-plan="Rent">
+                            Book on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="index.html#top" class="brand" aria-label="ProjeX Home">
+                        <img src="logo.png" alt="ProjeX Logo" class="brand-logo brand-logo-footer" width="852"
+                            height="328" loading="lazy" />
+                    </a>
+                    <p class="footer-tagline">Rent for your demo. Or buy to keep.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+                            aria-label="ProjeX on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20have%20a%20question%20about%20a%20project."
+                            target="_blank" rel="noopener noreferrer" class="social-link js-wa-book"
+                            data-wa-project="General Inquiry" data-wa-plan="Chat"
+                            aria-label="Chat with ProjeX on WhatsApp">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html#projects">Projects Catalog</a></li>
+                        <li><a href="index.html#rent-vs-buy">Rent vs Buy</a></li>
+                        <li><a href="index.html#how-it-works">How Renting Works</a></li>
+                        <li><a href="index.html#faq">FAQ</a></li>
+                        <li><a href="terms.html">Terms &amp; Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-callout">
+                    <span class="callout-badge">Custom Capstone Builds</span>
+                    <h3 class="callout-title">Request a Custom Project</h3>
+                    <p class="callout-desc">
+                        Need a specific ECE/EEE circuit, robotics rig, or AI/Full-Stack app built from your college
+                        synopsis?
+                    </p>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20would%20like%20to%20request%20a%20custom%20project."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm js-wa-book"
+                        data-wa-project="Custom Project Request" data-wa-plan="Custom Build">
+                        Request a Custom Project
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> ProjeX. Built for engineering students.</p>
+                <p class="footer-note">Hardware &amp; Software Capstone Rentals &bull; India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top" hidden>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
