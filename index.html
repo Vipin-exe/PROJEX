@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050507" />
+    <title>ProjeX — Rent or Buy College Capstone Hardware &amp; Software Projects</title>
+    <meta name="description"
+        content="Ready-to-demo hardware and software engineering capstone projects for ECE, EEE, CSE, IT, AI &amp; Robotics students. Rent for your viva or buy outright with full code and docs." />
+
+    <!-- Google Fonts: Space Grotesk + Inter + JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- 1. Sticky Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar-inner">
+            <a href="#top" class="brand" aria-label="ProjeX Home">
+                <img src="logo.png" alt="ProjeX Logo" class="brand-logo" width="852" height="328" />
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#rent-vs-buy" class="nav-link">Rent vs Buy</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20would%20like%20to%20book%20a%20final-year%20project."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm js-wa-book"
+                    data-wa-project="General Project Booking" data-wa-plan="Book">
+                    Book a Project
+                </a>
+
+                <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                    <span class="nav-toggle-bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div class="mobile-menu" id="mobile-menu" hidden>
+            <div class="container mobile-menu-inner">
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#how-it-works" class="mobile-nav-link">How It Works</a>
+                <a href="#rent-vs-buy" class="mobile-nav-link">Rent vs Buy</a>
+                <a href="#faq" class="mobile-nav-link">FAQ</a>
+                <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20would%20like%20to%20book%20a%20final-year%20project."
+                    target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full js-wa-book"
+                    data-wa-project="General Project Booking" data-wa-plan="Book">
+                    Book a Project
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 2. Hero Section -->
+        <section class="hero">
+            <div class="hero-pcb-bg" aria-hidden="true">
+                <svg class="hero-pcb-svg" viewBox="0 0 1200 600" fill="none" preserveAspectRatio="xMidYMid slice">
+                    <path d="M80 120 H280 L330 170 H520" stroke="url(#traceGrad)" stroke-width="1.5" />
+                    <path d="M1120 140 H910 L860 190 H710" stroke="url(#traceGrad)" stroke-width="1.5" />
+                    <path d="M140 470 H360 L410 420 H560" stroke="url(#traceGrad)" stroke-width="1.5" />
+                    <path d="M1060 450 H850 L800 400 H680" stroke="url(#traceGrad)" stroke-width="1.5" />
+                    <circle cx="80" cy="120" r="4" fill="#00C853" fill-opacity="0.55" />
+                    <circle cx="520" cy="170" r="4" fill="#00C853" fill-opacity="0.45" />
+                    <circle cx="1120" cy="140" r="4" fill="#00C853" fill-opacity="0.55" />
+                    <circle cx="710" cy="190" r="4" fill="#00C853" fill-opacity="0.45" />
+                    <circle cx="140" cy="470" r="4" fill="#00C853" fill-opacity="0.45" />
+                    <circle cx="1060" cy="450" r="4" fill="#00C853" fill-opacity="0.55" />
+                    <defs>
+                        <linearGradient id="traceGrad" x1="0" y1="0" x2="1200" y2="600" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#00C853" stop-opacity="0.35" />
+                            <stop offset="50%" stop-color="#00E676" stop-opacity="0.15" />
+                            <stop offset="100%" stop-color="#00C853" stop-opacity="0.35" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="hero-glow"></div>
+            </div>
+
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="pulse-dot" aria-hidden="true"></span>
+                        <span>For ECE &bull; EEE &bull; CSE &bull; IT &bull; AI &amp; Robotics Students</span>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Don't Overpay for Your Capstone Project.
+                        <span class="text-accent">Rent It.</span>
+                    </h1>
+
+                    <p class="hero-subtitle">
+                        Ready-to-demo hardware &amp; software capstone projects. Rent at a low price for your viva and
+                        review day, or buy outright with full source code and ownership.
+                    </p>
+
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary btn-lg">
+                            Browse Projects
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 12h14"></path>
+                                <path d="m12 5 7 7-7 7"></path>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20need%20help%20choosing%20a%20final-year%20project."
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-lg js-wa-book"
+                            data-wa-project="Capstone Consultation" data-wa-plan="Inquiry">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+
+                    <ul class="trust-strip" aria-label="Key assurances">
+                        <li class="trust-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                                <rect x="9" y="9" width="6" height="6"></rect>
+                                <path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 15h2M2 9h2M20 15h2M20 9h2"></path>
+                            </svg>
+                            <span>Hardware Kits &amp; Software Apps</span>
+                        </li>
+                        <li class="trust-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                            <span>Code, PPT &amp; Docs Included</span>
+                        </li>
+                        <li class="trust-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                                <path d="m9 12 2 2 4-4"></path>
+                            </svg>
+                            <span>Viva &amp; Demo Support</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Compact Startup Console / Kit Showcase Visual -->
+                <aside class="hero-showcase" aria-label="ProjeX Demo Preview">
+                    <div class="showcase-card">
+                        <div class="showcase-header">
+                            <div class="window-dots" aria-hidden="true">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <span class="showcase-tag">VIVA-READY BUILD</span>
+                        </div>
+
+                        <div class="showcase-body">
+                            <div class="showcase-row">
+                                <div class="showcase-node">
+                                    <span class="node-label">HARDWARE KIT</span>
+                                    <strong class="node-value">ESP32 Smart Energy Meter</strong>
+                                    <span class="node-meta">Tested PCB + Sensors + Live UI</span>
+                                </div>
+                                <div class="showcase-price-pill">Rent &#8377;699</div>
+                            </div>
+
+                            <div class="showcase-divider"></div>
+
+                            <div class="showcase-row">
+                                <div class="showcase-node">
+                                    <span class="node-label">SOFTWARE BUILD</span>
+                                    <strong class="node-value">AI Deepfake &amp; Fake News Detector</strong>
+                                    <span class="node-meta">PyTorch + FastAPI + Full Docs</span>
+                                </div>
+                                <div class="showcase-price-pill">Rent &#8377;599</div>
+                            </div>
+
+                            <div class="showcase-terminal">
+                                <div class="terminal-line">
+                                    <span class="term-prompt">$</span>
+                                    <span>projex check --viva-ready</span>
+                                </div>
+                                <div class="terminal-line term-ok">
+                                    <span>&#10003; Hardware calibrated &bull; Code &amp; PPT verified</span>
+                                </div>
+                                <div class="terminal-line term-ok">
+                                    <span>&#10003; Upgrade Rent &rarr; Buy anytime after review</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 3. Rent vs. Buy Comparison Section -->
+        <section class="section" id="rent-vs-buy">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Flexible Student Pricing</span>
+                    <h2 class="section-title">Rent for Review Day, or Buy to Keep</h2>
+                    <p class="section-subtitle">
+                        Pay only for what your semester requires. Start with a budget-friendly rental and upgrade to
+                        full ownership anytime.
+                    </p>
+                </div>
+
+                <div class="comparison-grid">
+                    <!-- Rent Plan -->
+                    <article class="plan-card plan-card-featured">
+                        <div class="plan-top">
+                            <span class="plan-badge plan-badge-popular">Most Popular</span>
+                            <h3 class="plan-title">Rent Plan</h3>
+                            <p class="plan-tagline">
+                                Ideal for final-year viva, internal reviews &amp; project expos without burning your
+                                wallet.
+                            </p>
+                            <div class="plan-price-row">
+                                <span class="plan-price">From &#8377;499</span>
+                                <span class="plan-price-note">/ review cycle</span>
+                            </div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Low rental fee (plus refundable security deposit for hardware kits)</span>
+                            </li>
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Working hardware kit or hosted/demo-ready software build for your review
+                                    period</span>
+                            </li>
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>1-on-1 code walkthrough &amp; viva prep included</span>
+                            </li>
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Option to upgrade to Buy later by paying only the difference</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20am%20interested%20in%20the%20Rent%20Plan%20for%20my%20project."
+                            target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full js-wa-book"
+                            data-wa-project="Any Listed Project" data-wa-plan="Rent">
+                            Book a Rent Plan
+                        </a>
+                    </article>
+
+                    <!-- Buy Plan -->
+                    <article class="plan-card">
+                        <div class="plan-top">
+                            <span class="plan-badge">Full Ownership</span>
+                            <h3 class="plan-title">Buy Plan</h3>
+                            <p class="plan-tagline">
+                                Best if your college requires permanent kit submission or you want to keep the full
+                                build.
+                            </p>
+                            <div class="plan-price-row">
+                                <span class="plan-price">From &#8377;2,499</span>
+                                <span class="plan-price-note">/ one-time</span>
+                            </div>
+                        </div>
+
+                        <ul class="plan-features">
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Full ownership of hardware PCB/kit or complete software source code &amp;
+                                    repository</span>
+                            </li>
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Full project report, IEEE-style documentation &amp; presentation PPT</span>
+                            </li>
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Dedicated setup, flashing &amp; deployment help on your laptop</span>
+                            </li>
+                            <li>
+                                <span class="check-icon" aria-hidden="true">&#10003;</span>
+                                <span>Yours to keep forever for submissions, portfolios &amp; demos</span>
+                            </li>
+                        </ul>
+
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20am%20interested%20in%20the%20Buy%20Plan%20for%20full%20ownership."
+                            target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full js-wa-book"
+                            data-wa-project="Any Listed Project" data-wa-plan="Buy">
+                            Book a Buy Plan
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. How Renting Works (4-Step Timeline) -->
+        <section class="section section-alt" id="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Simple 4-Step Process</span>
+                    <h2 class="section-title">How Renting Works</h2>
+                    <p class="section-subtitle">
+                        From picking your topic to walking out of your viva with confidence.
+                    </p>
+                </div>
+
+                <ol class="timeline-grid">
+                    <li class="timeline-step">
+                        <div class="step-header">
+                            <span class="step-number">01</span>
+                            <span class="step-connector" aria-hidden="true"></span>
+                        </div>
+                        <h3 class="step-title">Pick Your Project</h3>
+                        <p class="step-desc">
+                            Pick a ready hardware/software project from our catalog or request a custom topic approved
+                            by your guide.
+                        </p>
+                    </li>
+
+                    <li class="timeline-step">
+                        <div class="step-header">
+                            <span class="step-number">02</span>
+                            <span class="step-connector" aria-hidden="true"></span>
+                        </div>
+                        <h3 class="step-title">Book at Student Cost</h3>
+                        <p class="step-desc">
+                            Pay the low rental fee (plus a transparent refundable deposit if you are renting a physical
+                            hardware kit).
+                        </p>
+                    </li>
+
+                    <li class="timeline-step">
+                        <div class="step-header">
+                            <span class="step-number">03</span>
+                            <span class="step-connector" aria-hidden="true"></span>
+                        </div>
+                        <h3 class="step-title">Demo &amp; Walkthrough</h3>
+                        <p class="step-desc">
+                            Get your tested hardware kit or live software setup plus a full code &amp; architecture
+                            walkthrough before your review.
+                        </p>
+                    </li>
+
+                    <li class="timeline-step">
+                        <div class="step-header">
+                            <span class="step-number">04</span>
+                        </div>
+                        <h3 class="step-title">Ace Viva &amp; Return or Keep</h3>
+                        <p class="step-desc">
+                            Ace your viva and return the kit/end rental—or pay only the price difference to buy it
+                            outright.
+                        </p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- 5. Filterable Project Catalog -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Ready-to-Demo Catalog</span>
+                    <h2 class="section-title">Explore Capstone Projects</h2>
+                    <p class="section-subtitle">
+                        Tested hardware kits and production-grade software builds. Filter by domain and book instantly
+                        on WhatsApp.
+                    </p>
+                </div>
+
+                <!-- Category Filter Tabs -->
+                <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+                    <button type="button" class="filter-tab is-active" role="tab" aria-selected="true"
+                        data-filter="all">
+                        All <span class="tab-count">8</span>
+                    </button>
+                    <button type="button" class="filter-tab" role="tab" aria-selected="false"
+                        data-filter="iot-embedded">
+                        IoT &amp; Embedded
+                    </button>
+                    <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="ai-ml">
+                        AI &amp; Machine Learning
+                    </button>
+                    <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="fullstack">
+                        Full-Stack Web/App
+                    </button>
+                    <button type="button" class="filter-tab" role="tab" aria-selected="false"
+                        data-filter="robotics-eee">
+                        Robotics &amp; EEE
+                    </button>
+                </div>
+
+                <!-- Project Cards Grid (4 Hardware + 4 Software) -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Hardware 1 -->
+                    <article class="project-card" data-categories="iot-embedded">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-hardware">Hardware</span>
+                            <span class="category-tag">IoT &amp; Embedded</span>
+                        </div>
+                        <h3 class="project-title">Smart Energy Meter (ESP32)</h3>
+                        <p class="project-desc">
+                            Real-time voltage, current, and kWh billing tracker with live mobile alerts and overload
+                            cutoff.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>ESP32 + PZEM-004T + Relay + Web UI</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;699</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;3,499</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project" data-project="Smart Energy Meter (ESP32)"
+                                data-plan="Rent" data-price="₹699">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project" data-project="Smart Energy Meter (ESP32)"
+                                data-plan="Buy" data-price="₹3,499">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Hardware 2 -->
+                    <article class="project-card" data-categories="robotics-eee">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-hardware">Hardware</span>
+                            <span class="category-tag">Robotics &amp; EEE</span>
+                        </div>
+                        <h3 class="project-title">Autonomous Obstacle-Avoiding Rover</h3>
+                        <p class="project-desc">
+                            4WD smart rover with servo ultrasonic radar scanning and real-time motor path rerouting.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>Arduino Uno + HC-SR04 + L298N + Li-Ion</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;799</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;3,999</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project" data-project="Autonomous Obstacle-Avoiding Rover"
+                                data-plan="Rent" data-price="₹799">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project" data-project="Autonomous Obstacle-Avoiding Rover"
+                                data-plan="Buy" data-price="₹3,999">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Hardware 3 -->
+                    <article class="project-card" data-categories="iot-embedded">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-hardware">Hardware</span>
+                            <span class="category-tag">IoT &amp; Embedded</span>
+                        </div>
+                        <h3 class="project-title">IoT Patient Health Monitor</h3>
+                        <p class="project-desc">
+                            Continuous heart rate, SpO2, and temperature telemetry streamed to a live cloud dashboard.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>ESP32 + MAX30102 + DS18B20 + OLED</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;749</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;3,799</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project" data-project="IoT Patient Health Monitor"
+                                data-plan="Rent" data-price="₹749">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project" data-project="IoT Patient Health Monitor"
+                                data-plan="Buy" data-price="₹3,799">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Hardware 4 -->
+                    <article class="project-card" data-categories="robotics-eee">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-hardware">Hardware</span>
+                            <span class="category-tag">Robotics &amp; EEE</span>
+                        </div>
+                        <h3 class="project-title">Solar MPPT Charge Controller</h3>
+                        <p class="project-desc">
+                            Maximum Power Point Tracking DC-DC buck converter maximizing solar panel battery efficiency.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>Arduino Nano + MOSFET Buck + ACS712 + LCD</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;849</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;4,299</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project" data-project="Solar MPPT Charge Controller"
+                                data-plan="Rent" data-price="₹849">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project" data-project="Solar MPPT Charge Controller"
+                                data-plan="Buy" data-price="₹4,299">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Software 1 -->
+                    <article class="project-card" data-categories="ai-ml">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-software">Software</span>
+                            <span class="category-tag">AI &amp; Machine Learning</span>
+                        </div>
+                        <h3 class="project-title">AI Deepfake &amp; Fake News Detector</h3>
+                        <p class="project-desc">
+                            Multimodal classifier detecting synthetic media faces and misleading articles with
+                            confidence scores.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>Python + PyTorch + BERT + FastAPI</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;599</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;2,999</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project" data-project="AI Deepfake & Fake News Detector"
+                                data-plan="Rent" data-price="₹599">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project" data-project="AI Deepfake & Fake News Detector"
+                                data-plan="Buy" data-price="₹2,999">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Software 2 -->
+                    <article class="project-card" data-categories="fullstack">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-software">Software</span>
+                            <span class="category-tag">Full-Stack Web/App</span>
+                        </div>
+                        <h3 class="project-title">Smart Campus Placement &amp; Resume Matcher</h3>
+                        <p class="project-desc">
+                            End-to-end campus recruitment portal with automated skill parsing and candidate-role
+                            ranking.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>MongoDB + Express + React + Node.js</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;549</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;2,799</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project"
+                                data-project="Smart Campus Placement & Resume Matcher" data-plan="Rent"
+                                data-price="₹549">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project"
+                                data-project="Smart Campus Placement & Resume Matcher" data-plan="Buy"
+                                data-price="₹2,799">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Software 3 -->
+                    <article class="project-card" data-categories="ai-ml">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-software">Software</span>
+                            <span class="category-tag">AI &amp; Machine Learning</span>
+                        </div>
+                        <h3 class="project-title">Real-Time Face Recognition Attendance System</h3>
+                        <p class="project-desc">
+                            Live webcam facial recognition logger with anti-spoof checks and exportable CSV attendance
+                            sheets.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>Python + OpenCV + Flask + SQLite</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;499</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;2,499</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project"
+                                data-project="Real-Time Face Recognition Attendance System" data-plan="Rent"
+                                data-price="₹499">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project"
+                                data-project="Real-Time Face Recognition Attendance System" data-plan="Buy"
+                                data-price="₹2,499">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Software 4 -->
+                    <article class="project-card" data-categories="fullstack ai-ml">
+                        <div class="card-badges">
+                            <span class="domain-badge domain-software">Software</span>
+                            <span class="category-tag">Cybersecurity &bull; Full-Stack</span>
+                        </div>
+                        <h3 class="project-title">Phishing URL &amp; Network Intrusion Detector</h3>
+                        <p class="project-desc">
+                            Web security dashboard scanning suspicious URLs and packet anomalies using ML threat
+                            scoring.
+                        </p>
+                        <div class="project-stack">
+                            <span class="stack-label">Stack:</span>
+                            <span>React + Python + Scikit-Learn + FastAPI</span>
+                        </div>
+                        <div class="pricing-badges">
+                            <div class="price-pill price-rent">
+                                <span>Rent from</span>
+                                <strong>&#8377;599</strong>
+                            </div>
+                            <div class="price-pill price-buy">
+                                <span>Buy at</span>
+                                <strong>&#8377;2,899</strong>
+                            </div>
+                        </div>
+                        <div class="card-actions">
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-primary js-wa-project"
+                                data-project="Phishing URL & Network Intrusion Detector" data-plan="Rent"
+                                data-price="₹599">
+                                Rent This
+                            </a>
+                            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-outline js-wa-project"
+                                data-project="Phishing URL & Network Intrusion Detector" data-plan="Buy"
+                                data-price="₹2,899">
+                                Buy This
+                            </a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Custom Topic Banner -->
+                <div class="custom-banner">
+                    <div class="custom-banner-text">
+                        <h3>Have a custom IEEE paper or guide-approved topic?</h3>
+                        <p>Send us your synopsis or department requirements—we build custom hardware &amp; software
+                            projects to order.</p>
+                    </div>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20want%20to%20request%20a%20custom%20capstone%20project%20topic."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary js-wa-book"
+                        data-wa-project="Custom Capstone Topic" data-wa-plan="Custom Request">
+                        Request Custom Topic
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. What Every Project Includes (Feature Grid) -->
+        <section class="section section-alt" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Everything You Need to Pass</span>
+                    <h2 class="section-title">What Every Project Includes</h2>
+                    <p class="section-subtitle">
+                        Whether you rent for review day or buy outright, every ProjeX package ships complete and
+                        exam-ready.
+                    </p>
+                </div>
+
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Tested Working Build</h3>
+                        <p>
+                            Pre-calibrated hardware kit or verified live software deployment, stress-tested before it
+                            reaches your hands.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Clean Source Code &amp; Setup Guide</h3>
+                        <p>
+                            Readable, well-commented code with step-by-step README instructions so you can run and
+                            explain every module.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                                <line x1="16" y1="13" x2="8" y2="13"></line>
+                                <line x1="16" y1="17" x2="8" y2="17"></line>
+                            </svg>
+                        </div>
+                        <h3>Circuit Diagram / Architecture &amp; PPT</h3>
+                        <p>
+                            Block diagrams, pinout schematics or system architecture charts, and editable review slides
+                            ready for your panel.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Viva Prep &amp; Last-Minute Fixes</h3>
+                        <p>
+                            Expected examiner Q&amp;A walkthrough plus fast remote support if you hit a setup snag right
+                            before your review.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Interactive FAQ Accordion -->
+        <section class="section" id="faq">
+            <div class="container faq-container">
+                <div class="section-header">
+                    <span class="section-eyebrow">Got Questions?</span>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">
+                        Everything students ask about renting, deposits, viva support, and custom builds.
+                    </p>
+                </div>
+
+                <div class="faq-list" id="faq-list">
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-1"
+                            id="faq-btn-1">
+                            <span>How does renting work for hardware vs. software projects?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1" hidden>
+                            <div class="faq-answer-inner">
+                                <p>
+                                    For <strong>hardware projects</strong>, we ship or hand over the assembled, tested
+                                    kit along with the firmware, circuit diagram, and PPT. Once your review/viva is
+                                    over, you return the kit and get your security deposit back. For <strong>software
+                                        projects</strong>, we set up a live hosted demo or local demo environment on
+                                    your laptop for the review window with a guided code walkthrough, and end access
+                                    once your viva finishes—or let you upgrade to Buy for full repository ownership.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-2"
+                            id="faq-btn-2">
+                            <span>How does the refundable hardware deposit work?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2" hidden>
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Hardware rentals include a small refundable security deposit (typically
+                                    &#8377;1,000&ndash;&#8377;1,500 depending on the microcontroller and sensors) paid
+                                    along with the rental fee. As soon as you return the kit in working condition after
+                                    your viva, 100% of the deposit is refunded via UPI within 24 hours.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-3"
+                            id="faq-btn-3">
+                            <span>What happens if a sensor or module gets damaged during my demo?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3" hidden>
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Normal wear, loose jumper wires, or minor battery drain is completely fine and never
+                                    charged. If an expensive component (like an ESP32 board, Li-Ion pack, or sensor
+                                    module) is burnt due to wrong polarity or physically broken, we only deduct the
+                                    actual replacement cost of that single part from the deposit—never the full kit
+                                    price.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-4"
+                            id="faq-btn-4">
+                            <span>How many days does a rental last, and can I extend it?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4" hidden>
+                            <div class="faq-answer-inner">
+                                <p>
+                                    A standard rental covers <strong>5 to 7 days</strong>—plenty of time to practice
+                                    your demo before your internal review or final external viva. If your department
+                                    reschedules your review date, just message us on WhatsApp to extend at a minimal
+                                    per-day fee, or upgrade to the Buy Plan anytime by paying only the balance.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-5"
+                            id="faq-btn-5">
+                            <span>Do you support custom college topics or IEEE base papers?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-btn-5" hidden>
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Yes! If your project guide gave you a specific IEEE paper, custom sensor
+                                    combination, or problem statement, share the title or abstract with us on WhatsApp.
+                                    We will confirm feasibility, build timeline, and both Rent and Buy quotes within a
+                                    few hours.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-6"
+                            id="faq-btn-6">
+                            <span>How do hardware delivery and remote software setup work?</span>
+                            <span class="faq-icon" aria-hidden="true">+</span>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-btn-6" hidden>
+                            <div class="faq-answer-inner">
+                                <p>
+                                    Hardware kits are available for local pickup or courier delivery in protective
+                                    packaging with plug-and-play labels. Software builds are configured remotely over
+                                    Google Meet / AnyDesk directly on your system (or deployed to cloud), followed by a
+                                    live explanation session so you are 100% ready for panel questions.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <a href="#top" class="brand" aria-label="ProjeX Home">
+                        <img src="logo.png" alt="ProjeX Logo" class="brand-logo brand-logo-footer" width="852"
+                            height="328" />
+                    </a>
+                    <p class="footer-tagline">Rent for your demo. Or buy to keep.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="social-link"
+                            aria-label="ProjeX on Instagram">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span>Instagram</span>
+                        </a>
+                        <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20have%20a%20question%20about%20a%20project."
+                            target="_blank" rel="noopener noreferrer" class="social-link js-wa-book"
+                            data-wa-project="General Inquiry" data-wa-plan="Chat"
+                            aria-label="Chat with ProjeX on WhatsApp">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z">
+                                </path>
+                            </svg>
+                            <span>WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#projects">Projects Catalog</a></li>
+                        <li><a href="#rent-vs-buy">Rent vs Buy</a></li>
+                        <li><a href="#how-it-works">How Renting Works</a></li>
+                        <li><a href="#features">What's Included</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-callout">
+                    <span class="callout-badge">Custom Capstone Builds</span>
+                    <h3 class="callout-title">Request a Custom Project</h3>
+                    <p class="callout-desc">
+                        Need a specific ECE/EEE circuit, robotics rig, or AI/Full-Stack app built from your college
+                        synopsis?
+                    </p>
+                    <a href="https://wa.me/91XXXXXXXXXX?text=Hi%20ProjeX%2C%20I%20would%20like%20to%20request%20a%20custom%20project."
+                        target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm js-wa-book"
+                        data-wa-project="Custom Project Request" data-wa-plan="Custom Build">
+                        Request a Custom Project
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year">2026</span> ProjeX. Built for engineering students.</p>
+                <p class="footer-note">Hardware &amp; Software Capstone Rentals &bull; India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
