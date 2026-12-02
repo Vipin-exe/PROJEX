@@ -3,6 +3,7 @@
 
   // Placeholder WhatsApp number (+91XXXXXXXXXX -> 91XXXXXXXXXX for wa.me links)
   const WHATSAPP_NUMBER = '91XXXXXXXXXX';
+  const THEME_STORAGE_KEY = 'projex-theme';
 
   /**
    * Build a pre-filled WhatsApp chat URL.
@@ -11,6 +12,49 @@
    */
   function buildWhatsAppUrl(message) {
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+  }
+
+  /**
+   * Initialize Light / Dark theme toggle with localStorage persistence.
+   */
+  function initThemeToggle() {
+    const toggleBtn = document.getElementById('theme-toggle');
+    const metaTheme = document.getElementById('theme-color-meta');
+    if (!toggleBtn) return;
+
+    const labelEl = toggleBtn.querySelector('.theme-toggle-text');
+
+    function applyTheme(theme) {
+      const isLight = theme === 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+      toggleBtn.setAttribute('aria-pressed', String(isLight));
+      toggleBtn.setAttribute(
+        'aria-label',
+        isLight ? 'Switch to dark mode' : 'Switch to light mode'
+      );
+      if (labelEl) {
+        labelEl.textContent = isLight ? 'Dark' : 'Light';
+      }
+      if (metaTheme) {
+        metaTheme.setAttribute('content', isLight ? '#F6F8FA' : '#050507');
+      }
+    }
+
+    const initialTheme =
+      document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    applyTheme(initialTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      const current =
+        document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+      const next = current === 'light' ? 'dark' : 'light';
+      applyTheme(next);
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, next);
+      } catch (_) {
+        // Ignore storage errors in restricted/private browsing modes
+      }
+    });
   }
 
   /**
@@ -86,6 +130,62 @@
   }
 
   /**
+   * Highlight active desktop navbar link as the user scrolls through sections.
+   */
+  function initScrollSpy() {
+    if (!('IntersectionObserver' in window)) return;
+    const navLinks = Array.from(document.querySelectorAll('.nav-links .nav-link'));
+    if (!navLinks.length) return;
+
+    const sectionMap = new Map();
+    navLinks.forEach((link) => {
+      const targetId = link.getAttribute('href')?.replace(/^#/, '');
+      const section = targetId ? document.getElementById(targetId) : null;
+      if (section) sectionMap.set(section, link);
+    });
+
+    if (!sectionMap.size) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach((link) => link.classList.remove('is-active'));
+          const activeLink = sectionMap.get(entry.target);
+          if (activeLink) activeLink.classList.add('is-active');
+        });
+      },
+      { rootMargin: '-25% 0px -60% 0px', threshold: 0.01 }
+    );
+
+    sectionMap.forEach((_, section) => observer.observe(section));
+  }
+
+  /**
+   * Floating back-to-top button visibility & smooth scroll.
+   */
+  function initBackToTop() {
+    const backBtn = document.getElementById('back-to-top');
+    if (!backBtn) return;
+
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    function updateVisibility() {
+      backBtn.hidden = window.scrollY < 480;
+    }
+
+    window.addEventListener('scroll', updateVisibility, { passive: true });
+    updateVisibility();
+
+    backBtn.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion.matches ? 'auto' : 'smooth',
+      });
+    });
+  }
+
+  /**
    * Filterable project catalog with accessible tabs & smooth reveal.
    */
   function initProjectFilter() {
@@ -107,7 +207,6 @@
         card.classList.remove('is-entering');
         if (shouldShow) {
           card.classList.remove('is-hidden');
-          // Force reflow so enter animation replays cleanly on tab switch
           void card.offsetWidth;
           card.classList.add('is-entering');
         } else {
@@ -159,7 +258,6 @@
       btn.addEventListener('click', () => {
         const isCurrentlyOpen = btn.getAttribute('aria-expanded') === 'true';
 
-        // Close all items first for clean single-open accordion UX
         items.forEach((otherItem) => {
           const otherBtn = otherItem.querySelector('.faq-question');
           const otherId = otherBtn?.getAttribute('aria-controls');
@@ -191,8 +289,11 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    initThemeToggle();
     initWhatsAppLinks();
     initMobileNav();
+    initScrollSpy();
+    initBackToTop();
     initProjectFilter();
     initFaqAccordion();
     initCurrentYear();
