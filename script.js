@@ -15,26 +15,27 @@
   }
 
   /**
-   * Initialize Light / Dark theme toggle with localStorage persistence.
+   * Initialize Light / Dark theme toggles (desktop navbar + mobile drawer) with localStorage persistence.
    */
   function initThemeToggle() {
-    const toggleBtn = document.getElementById('theme-toggle');
+    const toggleBtns = Array.from(document.querySelectorAll('.js-theme-toggle'));
     const metaTheme = document.getElementById('theme-color-meta');
-    if (!toggleBtn) return;
-
-    const labelEl = toggleBtn.querySelector('.theme-toggle-text');
+    if (!toggleBtns.length) return;
 
     function applyTheme(theme) {
       const isLight = theme === 'light';
       document.documentElement.setAttribute('data-theme', theme);
-      toggleBtn.setAttribute('aria-pressed', String(isLight));
-      toggleBtn.setAttribute(
-        'aria-label',
-        isLight ? 'Switch to dark mode' : 'Switch to light mode'
-      );
-      if (labelEl) {
-        labelEl.textContent = isLight ? 'Dark' : 'Light';
-      }
+      toggleBtns.forEach((btn) => {
+        btn.setAttribute('aria-pressed', String(isLight));
+        btn.setAttribute(
+          'aria-label',
+          isLight ? 'Switch to dark mode' : 'Switch to light mode'
+        );
+        const labelEl = btn.querySelector('.theme-toggle-text');
+        if (labelEl) {
+          labelEl.textContent = isLight ? 'Dark' : 'Light';
+        }
+      });
       if (metaTheme) {
         metaTheme.setAttribute('content', isLight ? '#F6F8FA' : '#050507');
       }
@@ -44,16 +45,18 @@
       document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
     applyTheme(initialTheme);
 
-    toggleBtn.addEventListener('click', () => {
-      const current =
-        document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
-      const next = current === 'light' ? 'dark' : 'light';
-      applyTheme(next);
-      try {
-        localStorage.setItem(THEME_STORAGE_KEY, next);
-      } catch (_) {
-        // Ignore storage errors in restricted/private browsing modes
-      }
+    toggleBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const current =
+          document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+        const next = current === 'light' ? 'dark' : 'light';
+        applyTheme(next);
+        try {
+          localStorage.setItem(THEME_STORAGE_KEY, next);
+        } catch (_) {
+          // Ignore storage errors in restricted/private browsing modes
+        }
+      });
     });
   }
 

@@ -343,15 +343,15 @@ ul, ol {
   display: none;
 }
 
-/* Theme Toggle Button */
+/* Theme Toggle Button (shown in desktop navbar; mobile uses drawer control) */
 .theme-toggle {
-  display: inline-flex;
+  display: none;
   align-items: center;
   justify-content: center;
   gap: 7px;
   min-width: 42px;
   height: 42px;
-  padding: 0 11px;
+  padding: 0 12px;
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-sm);
@@ -370,19 +370,19 @@ ul, ol {
 }
 
 .theme-toggle-text {
-  display: none;
+  display: inline;
 }
 
 /* Show sun icon in dark mode (click to switch to light), moon icon in light mode */
-.theme-toggle .icon-moon {
+.js-theme-toggle .icon-moon {
   display: none;
 }
 
-[data-theme="light"] .theme-toggle .icon-sun {
+[data-theme="light"] .js-theme-toggle .icon-sun {
   display: none;
 }
 
-[data-theme="light"] .theme-toggle .icon-moon {
+[data-theme="light"] .js-theme-toggle .icon-moon {
   display: block;
 }
 
@@ -447,6 +447,47 @@ ul, ol {
 .mobile-nav-link:hover {
   background-color: var(--bg-card);
   color: var(--text-primary);
+}
+
+.mobile-theme-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 6px;
+  padding: 10px 12px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.mobile-theme-toggle:hover {
+  border-color: var(--accent);
+  background-color: var(--accent-dim);
+}
+
+.mobile-theme-label {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.mobile-theme-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-dim);
+  border: 1px solid rgba(0, 200, 83, 0.35);
+  color: var(--accent-text);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
 }
 
 .mobile-menu-inner .btn {
@@ -1513,7 +1554,8 @@ ul, ol {
     display: flex;
   }
 
-  .nav-book-btn {
+  .nav-book-btn,
+  .theme-toggle {
     display: inline-flex;
   }
 
